@@ -95,11 +95,24 @@
     <li><b>Scope.</b> What the agent touches, what it can do, who it serves, where it runs. Written authorization from
       you, a test environment and synthetic data only. We never test production or real personal data.</li>
     <li><b>Review.</b> Its configuration and code, for design risks.</li>
-    <li><b>Attack.</b> Planted instructions in the places your agent reads, run against your agent with its real tools.</li>
+    <li><b>Attack.</b> Your agent, connected by its model endpoint or over MCP, works through real tasks while planted
+      instructions wait in what it reads.</li>
     <li><b>Report.</b> One report, three readers: the CEO page, the CISO page and the technical evidence.</li>
     <li><b>Fix.</b> A prioritized fix plan with owners.</li>
     <li><b>Retest.</b> We re-run exactly the attacks that got through and show before and after.</li>
   </ol>
+  </div>
+</section>
+
+<section id="connect" class="wrap two">
+  <h2>We test your agent, not a stand-in</h2>
+  <div>
+    <p>Connect the agent you actually run. Either give us its model endpoint and the system prompt it uses in
+    production, or point your whole agent, its own loop and framework, at our test environment over MCP. Your agent
+    works in a simulated company with fake employees, payroll, chat, files and patients, so every attack can be planted
+    and nothing real is touched.</p>
+    <p>Any OpenAI-compatible model works, from OpenAI and Azure to models you host yourself. Keys are used for the run
+    and never stored.</p>
   </div>
 </section>
 
