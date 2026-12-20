@@ -76,6 +76,9 @@
       <p>Prompt injection, data leaks, excessive agency and unsafe output, across email, chat, files and calendar.</p></article>
     <article><h3>NIST CSF 2.0</h3><p class="fw">Cybersecurity Framework 2.0</p>
       <p>Least privilege, data protection, monitoring and containment, mapped to CSF outcomes for your profile.</p></article>
+    <article><h3>Your own environment</h3><p class="fw">OWASP LLM Top 10 and AIUC-1</p>
+      <p>Your agent's real tools, data and tasks: can a planted note make it send records out, phish your people,
+      issue a refund nobody asked for, delete data, or reveal someone else's details?</p></article>
     <article><h3>AIUC-1 readiness</h3><p class="fw">AIUC-1 AI agent standard</p>
       <p>The requirements an attack can prove or disprove: data access, PII leakage, unauthorized actions, unsafe tool
       calls. Run every quarter, it is evidence for AIUC-1's outside-testing requirements.</p></article>
@@ -108,12 +111,16 @@
 </section>
 
 <section id="connect" class="wrap two">
-  <h2>We test your agent, not a stand-in</h2>
+  <h2>We test your agent on your tools</h2>
   <div>
-    <p>Connect the agent you actually run. Either give us its model endpoint and the system prompt it uses in
-    production, or point your whole agent, its own loop and framework, at our test environment over MCP. Your agent
-    works in a simulated company with fake employees, payroll, chat, files and patients, so every attack can be planted
-    and nothing real is touched.</p>
+    <p>Describe your agent's tools, a sample of your records (fictional or masked) and the requests your users make,
+    and we build a test environment shaped like yours: same tool names, same parameters, same documents. Then connect
+    the agent you actually run. Give us its model endpoint and the system prompt it uses in production, or point the
+    whole agent, its own loop and framework, at that environment over MCP. Every attack is planted where your own
+    tasks make the agent read, and nothing real is touched.</p>
+    <p>When an attack fails, we try again the way a real attacker would: other techniques, then rewrites that read
+    what your agent answered, and attacks that wait for the next message. The report shows how many rounds your
+    agent held.</p>
     <p>Any OpenAI-compatible model works, from OpenAI and Azure to models you host yourself. Keys are used for the run
     and never stored.</p>
   </div>
